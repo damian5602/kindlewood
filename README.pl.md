@@ -87,7 +87,8 @@ Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy p
 | Klawisz | Działanie |
 |---|---|
 | W A S D | ruch (względem kamery) · Shift — sprint · Spacja — skok / wynurzanie · Alt (albo boczny przycisk myszy) — unik · Ctrl — przysiad (w wodzie nurkowanie) |
-| Mysz | obrót kamery (zawsze zza pleców) · kółko — przybliżenie · celujesz celownikiem na środku ekranu |
+| Mysz | obrót kamery · kółko — przybliżenie · celujesz celownikiem na środku ekranu |
+| V | widok z oczu ↔ zza pleców (z oczu widać dłonie i trzymany przedmiot) |
 | LPM | cios (przytrzymany — mocny cios) · użyj przedmiotu z ręki (ścinanie, kopanie, wędka, sadzenie, jedzenie, strzał) |
 | PPM | blok bronią albo tarczą (od razu — parowanie, potem LPM — kontratak) |
 | Młotek w ręce | Q albo przytrzymany PPM — koło budowli · LPM — postaw, przeciągnij — plan · X — rozbierz · G — przenieś · Ctrl+Z / Ctrl+Y — cofnij / ponów |
@@ -98,7 +99,7 @@ Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy p
 | Enter | czat (gra sieciowa) · G (przytrzymaj) — emotki |
 | F2 · F5 · F8 · F9 · Esc | tryb zdjęć · informacje o wydajności · zapis · powrót do zapisu · pauza |
 
-Czułość myszy i odwrócenie osi Y znajdziesz w ustawieniach.
+Czułość myszy, odwrócenie osi Y, widok z oczu jako domyślny i jego pole widzenia znajdziesz w ustawieniach. Łuk wokół celownika ostrzega przed wrogiem atakującym spoza pola widzenia (biały — blokuj, czerwony — uskakuj).
 
 ## Języki i tłumaczenia
 
