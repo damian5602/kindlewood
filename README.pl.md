@@ -86,7 +86,7 @@ Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy p
 
 | Klawisz | Działanie |
 |---|---|
-| W A S D | ruch (względem kamery) · Shift — sprint · Spacja — skok / wynurzanie, w walce unik · Alt — unik · Ctrl — przysiad (w wodzie nurkowanie) |
+| W A S D | ruch (względem kamery) · Shift — sprint · Spacja — skok / wynurzanie · Alt (albo boczny przycisk myszy) — unik · Ctrl — przysiad (w wodzie nurkowanie) |
 | Mysz | obrót kamery (zawsze zza pleców) · kółko — przybliżenie · celujesz celownikiem na środku ekranu |
 | LPM | cios (przytrzymany — mocny cios) · użyj przedmiotu z ręki (ścinanie, kopanie, wędka, sadzenie, jedzenie, strzał) |
 | PPM | blok bronią albo tarczą (od razu — parowanie, potem LPM — kontratak) |
