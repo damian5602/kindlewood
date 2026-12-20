@@ -87,7 +87,8 @@ Coming from an older (Unity) version? Saves and settings are moved over automati
 | Key | Action |
 |---|---|
 | W A S D | move (relative to the camera) · Shift — sprint · Space — jump / swim up · Alt (or a side mouse button) — dodge · Ctrl — crouch (dive in water) |
-| Mouse | turn the camera (always over the shoulder) · wheel — zoom · aim with the crosshair in the middle of the screen |
+| Mouse | turn the camera · wheel — zoom · aim with the crosshair in the middle of the screen |
+| V | first-person view ↔ over the shoulder (hands and held item visible in first person) |
 | Left mouse | attack (hold — heavy attack) · use the item in your hand (chop, mine, fish, plant, eat, shoot) |
 | Right mouse | block with a weapon or shield (right away — parry, then LMB — counter-attack) |
 | Hammer in hand | Q or hold RMB — build wheel · LMB — place, drag — plan · X — dismantle · G — move · Ctrl+Z / Ctrl+Y — undo / redo |
@@ -98,7 +99,7 @@ Coming from an older (Unity) version? Saves and settings are moved over automati
 | Enter | chat (multiplayer) · G (hold) — emotes |
 | F2 · F5 · F8 · F9 · Esc | photo mode · performance info · save · load last save · pause |
 
-Mouse sensitivity and invert Y are in the settings.
+Mouse sensitivity, invert Y, first person as the default view and its field of view are in the settings. An arc around the crosshair warns about an enemy attacking from outside your view (white — block, red — dodge).
 
 ## Languages and translations
 
