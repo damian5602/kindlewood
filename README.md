@@ -3,12 +3,13 @@
 **English** | [Polski](README.pl.md)
 
 A cozy voxel survival game for Windows — single player or with friends over the local network.
-Build a home in a living valley, meet villagers, explore caves and grow a magic beanstalk up to the floating islands.
+Build a home in a living valley, protect the sacred statue, meet villagers, explore caves and grow a magic beanstalk
+up to the floating islands.
 
 > 🤖 **Vibecoded.** Kindlewood is made almost entirely through AI-assisted development ("vibe coding"):
 > the game design comes from the author and the players' ideas, while the code, the voxel models, the sounds
-> and most of the content are written together with an AI assistant (Claude). It started as a Godot prototype
-> and is now built in Unity 6. Expect rough edges — the game changes almost every day.
+> and most of the content are written together with an AI assistant (Claude). It started as a Godot prototype,
+> moved to Unity 6, and now runs on its own engine written in Rust. Expect rough edges — the game changes almost every day.
 
 This repository only contains ready-to-play builds. The source code is not published here.
 
@@ -21,22 +22,51 @@ This repository only contains ready-to-play builds. The source code is not publi
 3. Updates are downloaded by the game itself — when a new version is available, an **Update** button appears
    in the bottom-right corner of the main menu.
 
-**Requirements:** Windows 10/11 (64-bit), a graphics card with DirectX 11 support. On weaker computers choose
+**Requirements:** Windows 10/11 (64-bit), a graphics card with DirectX 12 or Vulkan support. On weaker computers choose
 *Settings → Graphics → Graphics quality → Low*.
+
+Coming from an older (Unity) version? Saves and settings are moved over automatically on the first start.
+
+## New in 0.1.51
+
+- **Own game engine** — Kindlewood no longer runs on Unity: it starts faster and runs more smoothly.
+- **The sacred statue** — build it within the first 2 days. While it stands you respawn at your bed (or at the statue);
+  without it there is no respawn, and a curse makes hunger, cold and monsters worse every day. Every 3rd night
+  a wave of skeletons marches on the statue — defend it and repair it.
+- **Combat 2.0** — attack chains, heavy attacks that break guards, blocking and parrying with counter-attacks,
+  dodges, target lock, stamina, head and back hits; enemies flash white (block it) or red (dodge it) before striking.
+- **Building 2.0** — just take the hammer: a build wheel, drag to plan rows of walls, floors and fences that your
+  character builds by itself, snapping, dismantle with a refund, move, undo / redo.
+- **A new sky** — clouds drifting with the wind and changing with the weather, the sun, the moon in its current phase,
+  stars and the Milky Way, cloud shadows on the ground.
+- **Over-the-shoulder camera** — the mouse turns the camera and you aim everything with the crosshair.
+- **Creature studio** — browse every animal, monster and villager with animations, stats and sounds, generate new
+  creatures and compare their sizes.
+
+| | |
+|---|---|
+| ![The sacred statue at night](screenshots/sacred_statue.jpg) | ![The new sky at sunset](screenshots/sky.jpg) |
+| ![Combat 2.0 — parrying with a shield](screenshots/combat.jpg) | ![Creature studio — generator](screenshots/creature_studio.jpg) |
 
 ## What's in the game
 
 - **A living voxel world** — forests, mountains, deserts, tropics and lakes generated from a seed; four seasons
-  with snow and frozen lakes, weather (rain, storms, fog), day and night, full moons and the blood moon.
+  with snow and frozen lakes, weather (rain, storms, fog), day and night with drifting clouds, moon phases,
+  stars and the blood moon.
+- **The sacred statue** — the heart of your world: it lets you respawn and has to be defended from monster waves.
 - **Survival** — health, energy, hunger, thirst and warmth; clothes and armor; campfires, cooking, smoking and
   drying food that slowly spoils.
 - **Crafting and tools** — axes, pickaxes, bows, fishing rods, a workbench for repairs and upgrades, a furnace for ores.
-- **Building** — wooden and stone houses piece by piece (floors, walls, windows, doors, stairs, roofs), furniture,
-  fences, gates, bridges and pens for your animals.
+- **Combat** — swords, shields, bows and magic; chains, heavy attacks, blocks, parries and dodges; character classes
+  with a skill tree and active abilities.
+- **Building** — take the hammer and build wooden and stone houses piece by piece (floors, walls, windows, doors,
+  stairs, roofs), furniture, fences, gates, bridges and pens for your animals — or drag out a plan and let your
+  character build it.
 - **Animals** — over 40 kinds: rabbits, deer, moose, foxes, wolves, bears (brown, black and polar), boars, owls,
-  bees and their hives, fish, butterflies… Tame cats and wolves, keep sheep, cows and chickens.
+  bees and their hives, fish, butterflies… with detailed voxel models, young animals and their own voices.
+  Tame cats and wolves, keep sheep, cows and chickens.
 - **Monsters** — skeletons at night, Leshy (a forest guardian disguised as a tree) and his bush minions,
-  the Mushroom imp, spiders, scorpions and more. Creatures that attack you have glowing red eyes.
+  the Mushroom imp, spiders, scorpions and more. Wolves hunt in packs. Creatures that attack you have glowing red eyes.
 - **Villages** — wooden houses around a well; every villager has a name, a profession and their own goods to trade.
   Brave villagers fight monsters, the others hide at home. You can rob their chests… if nobody sees you.
 - **Residents** — build a proper room and a traveler or a miner moves in, talks about the world and trades with you.
@@ -49,29 +79,33 @@ This repository only contains ready-to-play builds. The source code is not publi
 
 | | |
 |---|---|
-| ![Villagers](screenshots/villagers.jpg) | ![Building a house](screenshots/building.jpg) |
+| ![Villagers](screenshots/villagers.jpg) | ![Building 2.0 — a house built with the hammer](screenshots/building2.jpg) |
 | ![Floating islands with ruins](screenshots/sky_islands.jpg) | ![Hot-air balloon](screenshots/balloon.jpg) |
 
 ## Controls
 
 | Key | Action |
 |---|---|
-| W A S D | move · Shift — sprint · Space — jump / swim up · Ctrl — crouch (dive in water) · Alt — dodge |
-| Left mouse | use the item in your hand (chop, throw, fish, plant, eat, build) · Right mouse — defend |
-| E | interact (pick up, drink, talk, open, add wood to the fire) · hold E — action wheel (pets) |
-| 1–8 | hotbar · T — torch · Q — shield (left hand) · Tab — next target |
-| I · C · M · F1 | inventory · crafting · map · journal |
-| H | house mode (rooms and residents) · R at a campfire — cooking |
-| Mouse / arrows | rotate the camera · wheel — zoom · V — camera mode (top-down / free / first person) |
+| W A S D | move (relative to the camera) · Shift — sprint · Space — jump / swim up, in combat a dodge · Alt — dodge · Ctrl — crouch (dive in water) |
+| Mouse | turn the camera (always over the shoulder) · wheel — zoom · aim with the crosshair in the middle of the screen |
+| Left mouse | attack (hold — heavy attack) · use the item in your hand (chop, mine, fish, plant, eat, shoot) |
+| Right mouse | block with a weapon or shield (right away — parry, then LMB — counter-attack) |
+| Hammer in hand | Q or hold RMB — build wheel · LMB — place, drag — plan · X — dismantle · G — move · Ctrl+Z / Ctrl+Y — undo / redo |
+| E | interact (pick up, drink, talk, open, add wood to the fire, repair the statue) · hold E — action wheel (pets) |
+| 1–8 | hotbar · T — torch · Q — shield (left hand) · Tab — target lock |
+| I · C · K · M · F1 | inventory · crafting · character and skill tree · map · journal |
+| Z · F · B · R | class abilities · H — house mode (rooms and residents) · R at a campfire — cooking |
 | Enter | chat (multiplayer) · G (hold) — emotes |
 | F2 · F5 · F8 · F9 · Esc | photo mode · performance info · save · load last save · pause |
+
+Mouse sensitivity and invert Y are in the settings.
 
 ## Languages and translations
 
 The game uses your system language (Polish or English). You can change it in
 *Settings → Gameplay → Language*.
 
-Translations are plain text files in `Kindlewood_Data/StreamingAssets/lang`:
+Translations are plain text files in `Assets/StreamingAssets/lang` (next to `Kindlewood.exe`):
 `pl.lang`, `en.lang` and `example.lang` — a template with a short description of the format.
 To add a language, copy `example.lang`, name it with a language code (for example `de.lang`),
 set `"Lang"` to the language name and translate the texts on the right side:
