@@ -86,7 +86,7 @@ Coming from an older (Unity) version? Saves and settings are moved over automati
 
 | Key | Action |
 |---|---|
-| W A S D | move (relative to the camera) · Shift — sprint · Space — jump / swim up, in combat a dodge · Alt — dodge · Ctrl — crouch (dive in water) |
+| W A S D | move (relative to the camera) · Shift — sprint · Space — jump / swim up · Alt (or a side mouse button) — dodge · Ctrl — crouch (dive in water) |
 | Mouse | turn the camera (always over the shoulder) · wheel — zoom · aim with the crosshair in the middle of the screen |
 | Left mouse | attack (hold — heavy attack) · use the item in your hand (chop, mine, fish, plant, eat, shoot) |
 | Right mouse | block with a weapon or shield (right away — parry, then LMB — counter-attack) |
