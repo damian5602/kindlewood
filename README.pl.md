@@ -3,12 +3,13 @@
 [English](README.md) | **Polski**
 
 Przytulna wokselowa gra survivalowa na Windows — dla jednego gracza albo z przyjaciółmi w sieci lokalnej.
-Zbuduj dom w żywej dolinie, poznaj wieśniaków, eksploruj jaskinie i wyhoduj magiczną fasolę aż do latających wysp.
+Zbuduj dom w żywej dolinie, broń świętego posągu, poznaj wieśniaków, eksploruj jaskinie i wyhoduj magiczną fasolę
+aż do latających wysp.
 
 > 🤖 **Vibecoded.** Kindlewood powstaje niemal w całości przy pomocy AI („vibe coding”): pomysły na grę są
 > autora i graczy, a kod, modele z wokseli, dźwięki i większość zawartości tworzone są razem z asystentem AI (Claude).
-> Gra zaczęła się jako prototyp w Godocie, teraz powstaje w Unity 6. Mogą zdarzać się niedoróbki — gra zmienia się
-> niemal codziennie.
+> Gra zaczęła się jako prototyp w Godocie, potem trafiła do Unity 6, a teraz działa na własnym silniku napisanym w Rust.
+> Mogą zdarzać się niedoróbki — gra zmienia się niemal codziennie.
 
 To repozytorium zawiera tylko gotowe wersje gry do pobrania. Kod źródłowy nie jest tu publikowany.
 
@@ -21,22 +22,50 @@ To repozytorium zawiera tylko gotowe wersje gry do pobrania. Kod źródłowy nie
 3. Kolejne wersje gra pobiera sama — gdy pojawi się nowa, w prawym dolnym rogu menu głównego zobaczysz przycisk
    **Aktualizuj**.
 
-**Wymagania:** Windows 10/11 (64-bit), karta graficzna z obsługą DirectX 11. Na słabszym komputerze wybierz
+**Wymagania:** Windows 10/11 (64-bit), karta graficzna z obsługą DirectX 12 albo Vulkan. Na słabszym komputerze wybierz
 *Ustawienia → Grafika → Jakość grafiki → Niska*.
+
+Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy pierwszym uruchomieniu.
+
+## Nowości w 0.1.51
+
+- **Własny silnik gry** — Kindlewood nie działa już na Unity: szybciej się uruchamia i płynniej działa.
+- **Święty posąg** — zbuduj go w ciągu pierwszych 2 dni. Dopóki stoi, odradzasz się przy łóżku (albo przy posągu);
+  bez niego nie ma odrodzenia, a klątwa co dzień wzmacnia głód, zimno i potwory. Co 3. noc fala szkieletów idzie
+  na posąg — broń go i naprawiaj.
+- **Walka 2.0** — serie ciosów, mocny cios przełamujący gardę, blok i parowanie z kontratakiem, uniki, przyklejenie
+  do celu, wytrzymałość, trafienia w głowę i plecy; przed ciosem wróg błyska na biało (blokuj) albo na czerwono (uskakuj).
+- **Budowanie 2.0** — wystarczy wziąć młotek: koło budowli, przeciąganiem planujesz rzędy ścian, podłogi i płoty,
+  które postać buduje sama, przyciąganie elementów, rozbiórka ze zwrotem, przenoszenie, cofnij / ponów.
+- **Nowe niebo** — chmury płynące z wiatrem i zmieniające się z pogodą, słońce, księżyc w aktualnej fazie, gwiazdy
+  i droga mleczna, cienie chmur na ziemi.
+- **Kamera zza pleców** — mysz obraca kamerę, a wszystko celujesz celownikiem.
+- **Studio stworów** — przeglądaj wszystkie zwierzęta, potwory i mieszkańców z animacjami, statystykami i dźwiękami,
+  generuj nowe stwory i porównuj ich wielkość.
+
+| | |
+|---|---|
+| ![Święty posąg nocą](screenshots/sacred_statue.jpg) | ![Nowe niebo o zachodzie słońca](screenshots/sky.jpg) |
+| ![Walka 2.0 — parowanie tarczą](screenshots/combat.jpg) | ![Studio stworów — generator](screenshots/creature_studio.jpg) |
 
 ## Co jest w grze
 
 - **Żywy wokselowy świat** — lasy, góry, pustynie, tropiki i jeziora generowane z ziarna; cztery pory roku ze śniegiem
-  i zamarzniętymi jeziorami, pogoda (deszcz, burze, mgła), dzień i noc, pełnie i krwawy księżyc.
+  i zamarzniętymi jeziorami, pogoda (deszcz, burze, mgła), dzień i noc z płynącymi chmurami, fazy księżyca, gwiazdy
+  i krwawy księżyc.
+- **Święty posąg** — serce twojego świata: pozwala się odradzać i trzeba go bronić przed falami potworów.
 - **Przetrwanie** — życie, energia, głód, pragnienie i ciepło; ubrania i zbroja; ogniska, gotowanie, wędzenie
   i suszenie jedzenia, które z czasem się psuje.
 - **Wytwarzanie i narzędzia** — siekiery, kilofy, łuki, wędki, warsztat do napraw i ulepszeń, piec do rud.
-- **Budowanie** — drewniane i kamienne domy element po elemencie (podłogi, ściany, okna, drzwi, schody, dachy),
-  meble, płoty, furtki, mosty i zagrody dla zwierząt.
+- **Walka** — miecze, tarcze, łuki i magia; serie, mocne ciosy, bloki, parowania i uniki; klasy postaci z drzewkiem
+  umiejętności i zdolnościami.
+- **Budowanie** — weź młotek i buduj drewniane i kamienne domy element po elemencie (podłogi, ściany, okna, drzwi,
+  schody, dachy), meble, płoty, furtki, mosty i zagrody dla zwierząt — albo wyznacz plan i pozwól postaci budować.
 - **Zwierzęta** — ponad 40 gatunków: króliki, sarny, łosie, lisy, wilki, niedźwiedzie (brunatne, czarne i polarne),
-  dziki, sowy, pszczoły i ule, ryby, motyle… Oswajaj koty i wilki, hoduj owce, krowy i kury.
+  dziki, sowy, pszczoły i ule, ryby, motyle… ze szczegółowymi modelami z wokseli, młodymi i własnymi głosami.
+  Oswajaj koty i wilki, hoduj owce, krowy i kury.
 - **Potwory** — nocą szkielety, Leszy (strażnik lasu udający drzewo) i jego krzaczory, Grzybiec, pająki, skorpiony
-  i inne. Stwory, które atakują, mają świecące czerwone oczy.
+  i inne. Wilki polują watahą. Stwory, które atakują, mają świecące czerwone oczy.
 - **Wioski** — drewniane domy wokół studni; każdy wieśniak ma imię, zawód i własne towary na wymianę. Odważni walczą
   z potworami, reszta chowa się w domach. Możesz okraść ich skrzynie… jeśli nikt nie widzi.
 - **Mieszkańcy** — zbuduj porządny pokój, a wprowadzi się Podróżnik albo Górnik: opowiada o świecie i handluje.
@@ -50,28 +79,32 @@ To repozytorium zawiera tylko gotowe wersje gry do pobrania. Kod źródłowy nie
 
 | | |
 |---|---|
-| ![Wieśniacy](screenshots/villagers.jpg) | ![Budowa domu](screenshots/building.jpg) |
+| ![Wieśniacy](screenshots/villagers.jpg) | ![Budowanie 2.0 — dom zbudowany młotkiem](screenshots/building2.jpg) |
 | ![Latające wyspy z ruinami](screenshots/sky_islands.jpg) | ![Balon](screenshots/balloon.jpg) |
 
 ## Sterowanie
 
 | Klawisz | Działanie |
 |---|---|
-| W A S D | ruch · Shift — sprint · Spacja — skok / wynurzanie · Ctrl — przysiad (w wodzie nurkowanie) · Alt — unik |
-| LPM | użyj przedmiotu z ręki (ścinanie, rzut, wędka, sadzenie, jedzenie, budowanie) · PPM — obrona |
-| E | otoczenie (podnieś, pij, rozmawiaj, otwórz, dołóż do ognia) · przytrzymaj E — koło działań (zwierzęta) |
-| 1–8 | pasek · T — pochodnia · Q — tarcza (lewa ręka) · Tab — następny cel |
-| I · C · M · F1 | ekwipunek · wytwarzanie · mapa · dziennik |
-| H | tryb domu (pokoje i mieszkańcy) · R przy ognisku — gotowanie |
-| Mysz / strzałki | obrót kamery · kółko — przybliżenie · V — tryb kamery (z góry / swobodna / z pierwszej osoby) |
+| W A S D | ruch (względem kamery) · Shift — sprint · Spacja — skok / wynurzanie, w walce unik · Alt — unik · Ctrl — przysiad (w wodzie nurkowanie) |
+| Mysz | obrót kamery (zawsze zza pleców) · kółko — przybliżenie · celujesz celownikiem na środku ekranu |
+| LPM | cios (przytrzymany — mocny cios) · użyj przedmiotu z ręki (ścinanie, kopanie, wędka, sadzenie, jedzenie, strzał) |
+| PPM | blok bronią albo tarczą (od razu — parowanie, potem LPM — kontratak) |
+| Młotek w ręce | Q albo przytrzymany PPM — koło budowli · LPM — postaw, przeciągnij — plan · X — rozbierz · G — przenieś · Ctrl+Z / Ctrl+Y — cofnij / ponów |
+| E | otoczenie (podnieś, pij, rozmawiaj, otwórz, dołóż do ognia, napraw posąg) · przytrzymaj E — koło działań (zwierzęta) |
+| 1–8 | pasek · T — pochodnia · Q — tarcza (lewa ręka) · Tab — przyklejenie do celu |
+| I · C · K · M · F1 | ekwipunek · wytwarzanie · postać i drzewko umiejętności · mapa · dziennik |
+| Z · F · B · R | zdolności klasy · H — tryb domu (pokoje i mieszkańcy) · R przy ognisku — gotowanie |
 | Enter | czat (gra sieciowa) · G (przytrzymaj) — emotki |
 | F2 · F5 · F8 · F9 · Esc | tryb zdjęć · informacje o wydajności · zapis · powrót do zapisu · pauza |
+
+Czułość myszy i odwrócenie osi Y znajdziesz w ustawieniach.
 
 ## Języki i tłumaczenia
 
 Gra używa języka systemu (polski albo angielski). Zmienisz go w *Ustawienia → Rozgrywka → Język*.
 
-Tłumaczenia to zwykłe pliki tekstowe w folderze `Kindlewood_Data/StreamingAssets/lang`:
+Tłumaczenia to zwykłe pliki tekstowe w folderze `Assets/StreamingAssets/lang` (obok `Kindlewood.exe`):
 `pl.lang`, `en.lang` i `example.lang` — wzór z krótkim opisem formatu (po angielsku).
 Aby dodać język, skopiuj `example.lang`, nazwij kopię kodem języka (np. `de.lang`), wpisz nazwę języka w `"Lang"`
 i przetłumacz teksty po prawej stronie:
