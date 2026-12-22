@@ -27,7 +27,16 @@ To repozytorium zawiera tylko gotowe wersje gry do pobrania. Kod źródłowy nie
 
 Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy pierwszym uruchomieniu.
 
-## Ostatnie nowości: 0.1.55–0.1.56-dev
+## Ostatnie nowości: 0.1.55–0.1.59-dev
+
+- **Nowe głosy kaczek** — cztery zaakceptowane warianty kwakania z łagodniejszym brzmieniem i wyciszonymi końcówkami.
+
+- **Przebudowane okna gry** — czytelniejszy ekwipunek, crafting, warsztat, handel, rozmowy, dziennik i skrzynie,
+  wyszukiwanie w listach, filtr dostępnych receptur i **Napraw wszystko** z łącznym kosztem materiałów.
+- **Gotowanie pozostaje widoczne** — wąski panel kuchni zostawia miejsce na siedzącą postać, ognisko i naczynie.
+  Dolny HUD chowa się podczas gotowania i wraca po wstaniu.
+- **Zwierzęta i animacje akcji** — płynniejsze czyszczenie piór i pływanie kaczki, bardziej
+  poziomy lot sowy, kontakt siekiery z pniem dopasowany do uderzenia i krótkie zaczerwienienie brzegów ekranu po obrażeniach.
 
 - **Narzędzia jednorącz z oczu** — siekiera, kilofy i pozostałe narzędzia są w prawej ręce w spoczynku, zamachu,
   ładowaniu mocnego ciosu i bloku. Lewa może trzymać pochodnię lub tarczę; łuk nadal korzysta z obu rąk.
@@ -47,6 +56,10 @@ W zapisach sprzed 0.1.55-dev wnętrza, łupy i stwory jaskiń odnawiają się we
 Wszyscy gracze LAN potrzebują tej samej wersji gry.
 
 ![Narzędzia jednorącz z oczu](screenshots/first_person_tools.jpg)
+
+![Narzędzia i naprawa zbiorcza w warsztacie](screenshots/interface_workshop.jpg)
+
+![Gotowanie przy ognisku](screenshots/cooking_sidebar.jpg)
 
 ![Eksploracja jaskini zza pleców](screenshots/caves_third_person.jpg)
 
