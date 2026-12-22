@@ -27,7 +27,16 @@ This repository only contains ready-to-play builds. The source code is not publi
 
 Coming from an older (Unity) version? Saves and settings are moved over automatically on the first start.
 
-## Recent updates: 0.1.55–0.1.56-dev
+## Recent updates: 0.1.55–0.1.59-dev
+
+- **New duck voices** — four approved quack variations with a softer tone and faded sample endings.
+
+- **Rebuilt game windows** — clearer inventory, crafting, workshop, trade, dialogue, journal and chest layouts,
+  searchable lists, an available-recipes filter and **Repair all** with the total material cost.
+- **Cooking stays visible** — a narrow kitchen sidebar leaves the seated character, campfire and cookware in view.
+  The bottom HUD hides while cooking and returns when standing up.
+- **Animal and action polish** — smoother duck preening and swimming, a more horizontal owl
+  flight pose, first-person axe contact aligned with chopping impacts, and a brief red screen-edge effect when hurt.
 
 - **One-handed first-person tools** — axes, pickaxes and other tools stay in the right hand while idle, swinging,
   charging and blocking. The left hand can hold a torch or shield; bows still use both hands.
@@ -47,6 +56,10 @@ Cave saves from before 0.1.55-dev reset their interiors, loot and creatures to t
 All LAN players need the same game version.
 
 ![One-handed first-person tools](screenshots/first_person_tools.jpg)
+
+![Workshop tools and repair all](screenshots/interface_workshop.jpg)
+
+![Campfire cooking](screenshots/cooking_sidebar.jpg)
 
 ![Third-person cave exploration](screenshots/caves_third_person.jpg)
 
