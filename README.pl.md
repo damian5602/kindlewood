@@ -27,7 +27,10 @@ To repozytorium zawiera tylko gotowe wersje gry do pobrania. Kod źródłowy nie
 
 Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy pierwszym uruchomieniu.
 
-## Nowości w 0.1.55-dev
+## Ostatnie nowości: 0.1.55–0.1.56-dev
+
+- **Narzędzia jednorącz z oczu** — siekiera, kilofy i pozostałe narzędzia są w prawej ręce w spoczynku, zamachu,
+  ładowaniu mocnego ciosu i bloku. Lewa może trzymać pochodnię lub tarczę; łuk nadal korzysta z obu rąk.
 
 - **Wygodniejsza eksploracja jaskiń** — szersze przejścia i szczeliny, wyższy strop korytarzy, większe drzwi podziemi
   i kamera, która przy przeszkodzie może przejść za drugie ramię. Generator sprawdza szeroką drogę do każdej sali.
@@ -40,8 +43,10 @@ Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy p
 - **Mniej zbędnego renderowania** — rekwizyty jaskiń poza kadrem i nieużywane cienie są pomijane z zachowaniem
   oświetlenia i jakości obrazu. Większe wnętrza nadal mogą wymagać więcej pracy GPU.
 
-Stare wnętrza, łupy i stwory jaskiń odnawiają się według nowego układu. Odkryte wejścia i ekwipunek gracza zostają.
+W zapisach sprzed 0.1.55-dev wnętrza, łupy i stwory jaskiń odnawiają się według nowego układu. Odkryte wejścia i ekwipunek gracza zostają.
 Wszyscy gracze LAN potrzebują tej samej wersji gry.
+
+![Narzędzia jednorącz z oczu](screenshots/first_person_tools.jpg)
 
 ![Eksploracja jaskini zza pleców](screenshots/caves_third_person.jpg)
 
