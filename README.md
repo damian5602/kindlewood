@@ -27,7 +27,25 @@ This repository only contains ready-to-play builds. The source code is not publi
 
 Coming from an older (Unity) version? Saves and settings are moved over automatically on the first start.
 
-## New in 0.1.51
+## New in 0.1.55-dev
+
+- **More comfortable cave exploration** — wider passages and fissures, higher corridor ceilings, larger dungeon doors
+  and a camera that can move to the other shoulder when obstructed. The generator checks a wide route into every room.
+- **Choose your loot** — cave chests open a contents window. Take a stack or half a stack; collect an empty chest intact
+  and place it again with the hammer.
+- **Improved first-person view** — lower hands and weapons, corrected axe orientation, bowstring and arrow alignment,
+  more natural wrists and eating animations. Hands and held items can be hidden in Gameplay settings.
+- **477 cartoon-style sound effects** — softer animal voices, footsteps, materials, combat, magic and ambience;
+  villagers have longer, more varied vocal phrases.
+- **Less unnecessary rendering** — off-screen cave props and unused shadow draws are skipped while preserving lighting
+  and visual quality. Larger interiors can still cost more GPU time.
+
+Older cave interiors, loot and creatures reset to the new layout. Discovered entrances and player inventory are preserved.
+All LAN players need the same game version.
+
+![Third-person cave exploration](screenshots/caves_third_person.jpg)
+
+## Earlier highlights: 0.1.51
 
 - **Own game engine** — Kindlewood no longer runs on Unity: it starts faster and runs more smoothly.
 - **The sacred statue** — build it within the first 2 days. While it stands you respawn at your bed (or at the statue);
