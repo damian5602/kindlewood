@@ -27,7 +27,25 @@ To repozytorium zawiera tylko gotowe wersje gry do pobrania. Kod źródłowy nie
 
 Masz starszą wersję (z Unity)? Zapisy i ustawienia przenoszą się same przy pierwszym uruchomieniu.
 
-## Nowości w 0.1.51
+## Nowości w 0.1.55-dev
+
+- **Wygodniejsza eksploracja jaskiń** — szersze przejścia i szczeliny, wyższy strop korytarzy, większe drzwi podziemi
+  i kamera, która przy przeszkodzie może przejść za drugie ramię. Generator sprawdza szeroką drogę do każdej sali.
+- **Wybór łupów** — skrzynie w jaskiniach otwierają okno zawartości. Zabierz stos albo połowę; pustą skrzynię można
+  spakować w całości i ponownie postawić młotkiem.
+- **Poprawiony widok z oczu** — ręce i broń niżej, poprawiona siekiera, cięciwa i miejsce startu strzały,
+  naturalniejsze nadgarstki i jedzenie. Widok rąk i przedmiotów można wyłączyć w ustawieniach rozgrywki.
+- **477 animowanych efektów dźwiękowych** — łagodniejsze głosy zwierząt, kroki, materiały, walka, magia i otoczenie;
+  mieszkańcy mają dłuższe, bardziej zróżnicowane frazy.
+- **Mniej zbędnego renderowania** — rekwizyty jaskiń poza kadrem i nieużywane cienie są pomijane z zachowaniem
+  oświetlenia i jakości obrazu. Większe wnętrza nadal mogą wymagać więcej pracy GPU.
+
+Stare wnętrza, łupy i stwory jaskiń odnawiają się według nowego układu. Odkryte wejścia i ekwipunek gracza zostają.
+Wszyscy gracze LAN potrzebują tej samej wersji gry.
+
+![Eksploracja jaskini zza pleców](screenshots/caves_third_person.jpg)
+
+## Wcześniejsze nowości: 0.1.51
 
 - **Własny silnik gry** — Kindlewood nie działa już na Unity: szybciej się uruchamia i płynniej działa.
 - **Święty posąg** — zbuduj go w ciągu pierwszych 2 dni. Dopóki stoi, odradzasz się przy łóżku (albo przy posągu);
