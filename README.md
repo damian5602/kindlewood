@@ -27,7 +27,10 @@ This repository only contains ready-to-play builds. The source code is not publi
 
 Coming from an older (Unity) version? Saves and settings are moved over automatically on the first start.
 
-## New in 0.1.55-dev
+## Recent updates: 0.1.55–0.1.56-dev
+
+- **One-handed first-person tools** — axes, pickaxes and other tools stay in the right hand while idle, swinging,
+  charging and blocking. The left hand can hold a torch or shield; bows still use both hands.
 
 - **More comfortable cave exploration** — wider passages and fissures, higher corridor ceilings, larger dungeon doors
   and a camera that can move to the other shoulder when obstructed. The generator checks a wide route into every room.
@@ -40,8 +43,10 @@ Coming from an older (Unity) version? Saves and settings are moved over automati
 - **Less unnecessary rendering** — off-screen cave props and unused shadow draws are skipped while preserving lighting
   and visual quality. Larger interiors can still cost more GPU time.
 
-Older cave interiors, loot and creatures reset to the new layout. Discovered entrances and player inventory are preserved.
+Cave saves from before 0.1.55-dev reset their interiors, loot and creatures to the new layout. Discovered entrances and player inventory are preserved.
 All LAN players need the same game version.
+
+![One-handed first-person tools](screenshots/first_person_tools.jpg)
 
 ![Third-person cave exploration](screenshots/caves_third_person.jpg)
 
