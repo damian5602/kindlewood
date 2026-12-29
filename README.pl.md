@@ -69,15 +69,14 @@ Wszyscy gracze LAN potrzebują tej samej wersji gry.
 - **Święty posąg** — zbuduj go w ciągu pierwszych 2 dni. Dopóki stoi, odradzasz się przy łóżku (albo przy posągu);
   bez niego nie ma odrodzenia, a klątwa co dzień wzmacnia głód, zimno i potwory. Co 3. noc fala szkieletów idzie
   na posąg — broń go i naprawiaj.
+  Cele świata prowadzą do pierwszego posągu. W nowym świecie możesz włączyć powrót do ostatniego świtu po śmierci całej drużyny bez posągu. Tracisz wtedy postępy od świtu.
 - **Walka 2.0** — serie ciosów, mocny cios przełamujący gardę, blok i parowanie z kontratakiem, uniki, przyklejenie
   do celu, wytrzymałość, trafienia w głowę i plecy; przed ciosem wróg błyska na biało (blokuj) albo na czerwono (uskakuj).
-- **Budowanie 2.0** — wystarczy wziąć młotek: koło budowli, przeciąganiem planujesz rzędy ścian, podłogi i płoty,
-  które postać buduje sama, przyciąganie elementów, rozbiórka ze zwrotem, przenoszenie, cofnij / ponów.
+- **Budowanie** — wyznacz młotkiem ściany, podłogi i dachy. Przytrzymaj LPM, by dostarczyć materiały. Możesz przerwać i wrócić do pracy. Wstawiaj drzwi i okna w plany lub gotowe ściany.
 - **Nowe niebo** — chmury płynące z wiatrem i zmieniające się z pogodą, słońce, księżyc w aktualnej fazie, gwiazdy
   i droga mleczna, cienie chmur na ziemi.
-- **Kamera zza pleców** — mysz obraca kamerę, a wszystko celujesz celownikiem.
-- **Studio stworów** — przeglądaj wszystkie zwierzęta, potwory i mieszkańców z animacjami, statystykami i dźwiękami,
-  generuj nowe stwory i porównuj ich wielkość.
+- **Kamera** — klawisz V przełącza widok z oczu i zza pleców.
+- **Studio stworów** — ustaw sygnały i trafienia na osi czasu, porównaj szkice i przećwicz parowanie z trzech kamer. Zablokuj cechy, wylosuj cztery odmiany i porównaj młode z dorosłym osobnikiem.
 
 | | |
 |---|---|
