@@ -69,15 +69,14 @@ All LAN players need the same game version.
 - **The sacred statue** — build it within the first 2 days. While it stands you respawn at your bed (or at the statue);
   without it there is no respawn, and a curse makes hunger, cold and monsters worse every day. Every 3rd night
   a wave of skeletons marches on the statue — defend it and repair it.
+  World goals guide you to your first statue. New worlds can allow a return to the last dawn if everyone dies without a statue. This rolls back progress made since dawn.
 - **Combat 2.0** — attack chains, heavy attacks that break guards, blocking and parrying with counter-attacks,
   dodges, target lock, stamina, head and back hits; enemies flash white (block it) or red (dodge it) before striking.
-- **Building 2.0** — just take the hammer: a build wheel, drag to plan rows of walls, floors and fences that your
-  character builds by itself, snapping, dismantle with a refund, move, undo / redo.
+- **Building** — draw walls, floors and roofs with the hammer. Hold the left mouse button to supply materials. Release to pause and resume later. Fit doors and windows into plans or finished walls.
 - **A new sky** — clouds drifting with the wind and changing with the weather, the sun, the moon in its current phase,
   stars and the Milky Way, cloud shadows on the ground.
-- **Over-the-shoulder camera** — the mouse turns the camera and you aim everything with the crosshair.
-- **Creature studio** — browse every animal, monster and villager with animations, stats and sounds, generate new
-  creatures and compare their sizes.
+- **Camera** — press V to switch between first person and third person.
+- **Creature Studio** — tune cues and impacts on the animation timeline, compare drafts and practice shield parries from three camera angles. Lock traits, roll four variants and compare young and adult creatures.
 
 | | |
 |---|---|
