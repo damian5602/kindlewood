@@ -22,6 +22,8 @@ Otwórz **C**, wpisz nazwę przedmiotu i włącz filtr dostępnych receptur. Wy�
 
 Przy warsztacie sprawdź koszt opcji **Napraw wszystko**. Jeśli oszczędzasz materiały na posąg, napraw tylko potrzebne narzędzie.
 
+Kilofem wydobywasz kamień partiami. Możesz przerwać pracę i odłożyć zebrany materiał do skrzyni. Skrzynia mieści **40 stosów**. Przy ustawianiu ogniska sprawdź kolor podglądu. Czerwony oznacza, że trzeba zmienić miejsce.
+
 ## Posiłek nad wodą
 
 ![Gotowanie przy ognisku](../screenshots/cooking_sidebar.jpg)

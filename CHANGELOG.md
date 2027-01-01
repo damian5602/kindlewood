@@ -4,9 +4,36 @@
 
 Screenshots illustrate the features. Some were taken in later builds.
 
+## [0.1.63-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.63-dev) · Wings of the Curse
+
+**Latest release**　·　01.01.2027
+
+![Wings of the Curse](screenshots/winged.png)
+
+### Added
+
+- Nine new flying monsters hunt at night, even near a sacred statue. They arrive more often under a Blood Moon, the only time you can encounter a Shadow Wyrm.
+- Each species has a special attack with its own animations and sounds. Watch the Strzyga’s hands for lightning and jump over the Gargoyle’s shockwave.
+- Open the Monsters tab in F6 to preview 15 animations for each flying creature. Preview creatures do not attack.
+
+### Changed
+
+- Skeletons now roam in daylight while the curse is active. Build the sacred statue to lift the curse and make clear days safe from skeletons again.
+- Without a statue, flying monsters also appear in daylight. A stronger curse brings more enemies and a wider range of species.
+- Chests now hold 40 stacks instead of 20. Existing chests keep their contents.
+- Mining with a pickaxe now yields stone in batches as you break up the rock.
+
+### Fixed
+
+- E shows a single interaction. When a chest and workbench stand together, you open the nearer one. You can hide the E prompt for cats in Settings.
+- The campfire preview shows the actual model and changes color to indicate whether you can place it.
+
 ## [0.1.62-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.62-dev) · Creature Studio and the campfire menu
 
-**Latest release**　·　29.12.2026
+29.12.2026
+
+<details>
+<summary>Show changes · 0.1.62-dev</summary>
 
 ![Creature Studio and the campfire menu](screenshots/trial.png)
 
@@ -29,6 +56,8 @@ Screenshots illustrate the features. Some were taken in later builds.
 ### Notes
 
 - Workshop settings are for previews. Exporting them does not change combat in saved worlds.
+
+</details>
 
 ## [0.1.61-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.61-dev) · Building, combat and caves
 

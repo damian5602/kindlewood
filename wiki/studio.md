@@ -22,6 +22,12 @@ Toggle **A** and **B** to compare the baseline and your draft from the same came
 
 Select **Combat**. Compare side, first-person and third-person views. Adjust the distance, add a wall and press **Q** to parry. Return to the same point on the timeline to compare the reach of a strike from each angle.
 
+## Recognise an aerial attack
+
+![Shadow Wyrm in Creature Studio](../screenshots/winged-studio.png)
+
+Select a flying monster and play its special attack in slow motion. In solo play or as the host, open **F6 → Monsters** in the world and pick one of 15 animations. The preview creature will not attack you.
+
 ## Generate variants
 
 ![Generator with trait locks](../screenshots/generator.png)

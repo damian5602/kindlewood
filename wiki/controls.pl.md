@@ -23,6 +23,8 @@
 
 Czułość myszy, odwrócenie osi Y, widok z oczu jako domyślny i jego pole widzenia znajdziesz w ustawieniach. Łuk wokół celownika ostrzega przed wrogiem atakującym spoza pola widzenia (biały — blokuj, czerwony — uskakuj).
 
+Gdy skrzynia stoi obok warsztatu, **E** otwiera bliższy obiekt. W ustawieniach wyłącz **Pokazuj podpowiedź E przy kotach**, żeby ukryć komunikat i zachować koło poleceń.
+
 ## Języki i tłumaczenia
 
 Gra używa języka systemu (polski albo angielski). Zmienisz go w *Ustawienia → Rozgrywka → Język*.

@@ -22,6 +22,12 @@ Przełączaj **A** i **B**, aby porównać wzorzec ze szkicem w tym samym ujęci
 
 Otwórz **Walka**. Porównaj widok z boku, z oczu i zza pleców. Zmieniaj odległość, dodaj ścianę i paruj klawiszem **Q**. Wróć do tego samego momentu na osi, żeby porównać zasięg ciosu w każdym ujęciu.
 
+## Jak rozpoznać atak z powietrza
+
+![Żmij Cienia w Studiu stworów](../screenshots/winged-studio.png)
+
+Wybierz latającego potwora i odtwórz atak specjalny w zwolnionym tempie. W grze solo lub jako gospodarz otwórz **F6 → Potwory** i wybierz jedną z 15 animacji. Stwór pokazowy nie atakuje.
+
 ## Wylosuj odmiany
 
 ![Generator i blokady cech](../screenshots/generator.png)

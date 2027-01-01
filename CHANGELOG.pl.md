@@ -4,9 +4,36 @@
 
 Zdjęcia ilustrują opisane funkcje. Część pochodzi z nowszych wersji gry.
 
+## [0.1.63-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.63-dev) · Skrzydła klątwy
+
+**Najnowsza wersja**　·　01.01.2027
+
+![Skrzydła klątwy](screenshots/winged.png)
+
+### Dodano
+
+- Nad światem lata dziewięć nowych potworów. Nocą polują nawet przy świętym posągu. Podczas Krwawego Księżyca przylatują częściej i możesz spotkać Żmija Cienia.
+- Każdy gatunek ma własny atak specjalny, animacje i dźwięki. Obserwuj dłonie Strzygi przed piorunem i przeskocz falę uderzeniową Gargulca.
+- W menu F6 wybierz zakładkę Potwory, aby obejrzeć 15 animacji każdego z latających stworów. Przywołany do pokazu stwór nie atakuje.
+
+### Zmieniono
+
+- Podczas klątwy szkielety pojawiają się także za dnia. Gdy postawisz święty posąg, szkielety na powierzchni znów będą pojawiać się tylko w nocy lub podczas burzy.
+- Bez posągu latające potwory pojawiają się też w dzień. Wraz z nasileniem klątwy rośnie liczba i różnorodność przeciwników.
+- Skrzynie mieszczą 40 stosów zamiast 20. Zawartość starych skrzyń zostaje zachowana.
+- Podczas wydobywania kilofem dostajesz kamień partiami, proporcjonalnie do rozbitej części skały.
+
+### Naprawiono
+
+- Klawisz E wskazuje jedną interakcję. Przy stojących obok siebie skrzyni i warsztacie otworzysz bliższy obiekt. W ustawieniach możesz ukryć podpowiedź E przy kotach.
+- Podgląd ogniska pokazuje jego model i kolorem wskazuje, czy możesz je tam postawić.
+
 ## [0.1.62-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.62-dev) · Studio stworów i menu Ognisko
 
-**Najnowsza wersja**　·　29.12.2026
+29.12.2026
+
+<details>
+<summary>Pokaż zmiany · 0.1.62-dev</summary>
 
 ![Studio stworów i menu Ognisko](screenshots/trial.png)
 
@@ -29,6 +56,8 @@ Zdjęcia ilustrują opisane funkcje. Część pochodzi z nowszych wersji gry.
 ### Uwagi
 
 - Ustawienia z Pracowni służą do prób. Eksport nie zmienia walki w zapisanych światach.
+
+</details>
 
 ## [0.1.61-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.61-dev) · Budowanie, walka i jaskinie
 

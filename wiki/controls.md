@@ -23,6 +23,8 @@
 
 Mouse sensitivity, invert Y, first person as the default view and its field of view are in the settings. An arc around the crosshair warns about an enemy attacking from outside your view (white — block, red — dodge).
 
+When a chest stands beside a workbench, **E** opens the closer one. Turn off **Show E prompt for cats** in Settings to hide the hint and keep the action wheel.
+
 ## Languages and translations
 
 The game uses your system language (Polish or English). You can change it in

@@ -15,6 +15,20 @@ An arc around the crosshair points towards an incoming attack, even from behind.
 
 With the hammer put away, **Q** equips a shield. **Tab** locks onto a target. Hold **LMB** to charge a guard-breaking attack. Save some stamina to dodge. After a hit, check the HUD for remaining poison, slow, burn or guard-break time.
 
+## When something flies overhead
+
+![A Shadow Wyrm summoned in preview mode](../screenshots/winged.png)
+
+A statue keeps flying monsters away from the surface **during daylight**. Up to two can hunt nearby at night. Under a Blood Moon they arrive more often and the limit rises to three. A strong curse adds one to either limit. While the curse lasts, watch for skeletons even on sunny days.
+
+| Enemy | What to watch for |
+|---|---|
+| Bloodbat and Ash Moth | The bat drains blood. The moth briefly forces you to look at it. |
+| Wraith Raven and Grave Hornet | A gust from the raven’s wings stuns you. The hornet spits venom. |
+| Will-o'-the-wisp and Fire Wisp | The icy blast slows you down. The fiery one sets you alight. |
+| Strzyga and Gargoyle | Watch the Strzyga’s hands for lightning. Jump over the shockwave when the Gargoyle hits the ground. |
+| Shadow Wyrm | It breathes fire and only appears in the wild on Blood Moon nights. |
+
 ## Practise with a wolf
 
 ![Wolf attack area and parry timing](../screenshots/trial.png)

@@ -22,6 +22,8 @@ Press **C**, enter an item name and filter for available recipes. Turn the filte
 
 Check the cost of **Repair all** at the workbench. If you are saving materials for the statue, repair just the tool you need.
 
+A pickaxe yields stone in batches as you mine. You can stop early and store the stone in a chest, which holds **40 stacks**. When placing a campfire, move it if the preview turns red.
+
 ## A meal by the water
 
 ![Cooking by the campfire](../screenshots/cooking_sidebar.jpg)
