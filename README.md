@@ -16,6 +16,8 @@ Gather supplies, build a home and defend the sacred statue. Delve underground fo
 | [![Caves and islands](screenshots/sky.jpg)](wiki/exploration.md)<br>**[Caves and islands](wiki/exploration.md)**<br>Underground routes and sky islands | [![Local multiplayer](screenshots/village.jpg)](wiki/multiplayer.md)<br>**[Local multiplayer](wiki/multiplayer.md)**<br>Hosting, joining and saving |
 | [![Creature Studio](screenshots/timeline.png)](wiki/studio.md)<br>**[Creature Studio](wiki/studio.md)**<br>Timeline, combat preview and generator | [![Controls and settings](screenshots/hud.png)](wiki/controls.md)<br>**[Controls and settings](wiki/controls.md)**<br>Hotkeys, camera and languages |
 
+[**Settlement defenses**](wiki/defenses.md) · Four defenses, recipes and range previews. Choose a trap for your gate and stock up on bolts.
+
 <a id="install"></a>
 
 ## Download and install

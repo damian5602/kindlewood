@@ -17,6 +17,8 @@ Press **Enter** for chat. One player can plan a [house](building.md) while anoth
 
 The host runs and saves the world. Wait for a save before ending a session. Reconnect to the same host and world to continue.
 
+The host can enable **Build without materials** for themselves in **F6 → Building**. Other players still need supplies. [Settlement defenses](defenses.md).
+
 ---
 
 [← Caves and islands](exploration.md)　·　[Player wiki](../README.md)　·　[Creature Studio →](studio.md)

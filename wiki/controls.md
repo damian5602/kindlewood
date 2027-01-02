@@ -45,6 +45,8 @@ set `"Lang"` to the language name and translate the texts on the right side.
 
 Missing texts fall back to English. The translation is still in progress — some parts of the game are only in Polish for now.
 
+**F6 → Building** lets solo players and hosts build without materials. Hold **E** at a [ballista or gate hammer](defenses.md) to prepare it.
+
 ---
 
 [← Creature Studio](studio.md)　·　[Player wiki](../README.md)　·　[The first two days →](first-days.md)

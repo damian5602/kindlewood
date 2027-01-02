@@ -26,6 +26,8 @@ Choose a window or door on the wheel. Aim at a finished wall or a plan, then con
 
 Press **H** to check [room requirements](villages.md).
 
+Open [Defense](defenses.md) for two magical and two mechanical defenses. Point the hammer’s arrow across the path to your gate.
+
 ---
 
 [← Workshop and campfire](crafting.md)　·　[Player wiki](../README.md)　·　[Combat and defence →](combat.md)

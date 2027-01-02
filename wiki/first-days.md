@@ -26,6 +26,8 @@ With the statue standing, you respawn at your bed or at the statue. Without it, 
 
 Prepare for a raid every third night. Press **E** to repair the statue. Three stones and two sticks restore up to 100 durability. Repairs are half as effective for 8 seconds after a hit.
 
+Once built, the statue powers [Storm Eye and Frost Bloom](defenses.md) within 20 m.
+
 ---
 
 [← Controls and settings](controls.md)　·　[Player wiki](../README.md)　·　[Workshop and campfire →](crafting.md)

@@ -30,6 +30,8 @@ A pickaxe yields stone in batches as you mine. You can stop early and store the 
 
 Cast with **LMB** and click again when the float dips. Fish need open water. Light a fire, add fuel with **E** and cook with **R**. Smoke or dry food before a long trip to slow spoilage.
 
+At an empty [ballista](defenses.md), hold E for 2 seconds to turn 6 sticks and an iron ingot into 6 loaded bolts.
+
 ---
 
 [← The first two days](first-days.md)　·　[Player wiki](../README.md)　·　[Building a home →](building.md)

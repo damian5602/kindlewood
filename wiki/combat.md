@@ -39,6 +39,8 @@ Press **K** to review the next skill rank before spending points.
 
 ![Previewing the next skill rank](../screenshots/skills.png)
 
+[Storm Eye and the ballista](defenses.md) target ground and flying monsters. At a gate, combine Frost Bloom’s slow with the hammer’s knockback.
+
 ---
 
 [← Building a home](building.md)　·　[Player wiki](../README.md)　·　[Villages and residents →](villages.md)

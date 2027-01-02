@@ -26,6 +26,8 @@ W kole budowli wybierz drzwi lub okno. Wyceluj w gotową ścianę albo jej plan 
 
 Otwórz **H**, żeby sprawdzić [warunki zamieszkania](villages.pl.md).
 
+W zakładce [Obrona](defenses.pl.md) znajdziesz dwie budowle magiczne i dwie mechaniczne. Przy ustawianiu młota skieruj strzałkę na drogę do bramy.
+
 ---
 
 [← Warsztat i ognisko](crafting.pl.md)　·　[Wiki gracza](../README.pl.md)　·　[Walka i obrona →](combat.pl.md)

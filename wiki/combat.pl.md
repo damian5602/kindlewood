@@ -39,6 +39,8 @@ Punkty umiejętności wydasz pod **K**. Najpierw porównaj efekt kolejnego pozio
 
 ![Podgląd kolejnego poziomu umiejętności](../screenshots/skills.png)
 
+[Oko Burzy i balista](defenses.pl.md) atakują potwory na ziemi i w powietrzu. Jeśli chcesz osłonić bramę, połącz spowolnienie Kwiatu Mrozu z uderzeniem młota.
+
 ---
 
 [← Budowa domu](building.pl.md)　·　[Wiki gracza](../README.pl.md)　·　[Wioski i mieszkańcy →](villages.pl.md)

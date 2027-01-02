@@ -30,6 +30,8 @@ Kilofem wydobywasz kamień partiami. Możesz przerwać pracę i odłożyć zebra
 
 Zarzuć wędkę **LPM**. Kiedy spławik zanurkuje, ponownie kliknij **LPM**. W zamarzniętej wodzie nie złowisz ryb. Rozpal ognisko, dołóż opał klawiszem **E** i gotuj pod **R**. Przed dłuższą wyprawą uwędź albo wysusz żywność, żeby wolniej się psuła.
 
+Przy pustej [baliście](defenses.pl.md) przytrzymaj E przez 2 s. Z 6 patyków i sztabki żelaza od razu załadujesz 6 bełtów.
+
 ---
 
 [← Pierwsze dwa dni](first-days.pl.md)　·　[Wiki gracza](../README.pl.md)　·　[Budowa domu →](building.pl.md)

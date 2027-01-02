@@ -16,6 +16,8 @@ Zbierz zapasy, postaw dom i obroń święty posąg. Wyrusz pod ziemię po rudę 
 | [![Jaskinie i wyspy](screenshots/sky.jpg)](wiki/exploration.pl.md)<br>**[Jaskinie i wyspy](wiki/exploration.pl.md)**<br>Wyprawy pod ziemię i ponad chmury | [![Gra w sieci lokalnej](screenshots/village.jpg)](wiki/multiplayer.pl.md)<br>**[Gra w sieci lokalnej](wiki/multiplayer.pl.md)**<br>Zakładanie gry, dołączanie i zapisy |
 | [![Studio stworów](screenshots/timeline.png)](wiki/studio.pl.md)<br>**[Studio stworów](wiki/studio.pl.md)**<br>Oś czasu, symulator walki i generator | [![Sterowanie i ustawienia](screenshots/hud.png)](wiki/controls.pl.md)<br>**[Sterowanie i ustawienia](wiki/controls.pl.md)**<br>Klawisze, kamera i języki |
 
+[**Obrona osady**](wiki/defenses.pl.md) · Cztery budowle, przepisy i podgląd zasięgu. Sprawdź, co postawić przy bramie i jak przygotować zapas bełtów.
+
 <a id="install"></a>
 
 ## Pobieranie i instalacja

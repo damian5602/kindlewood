@@ -4,9 +4,26 @@
 
 Screenshots illustrate the features. Some were taken in later builds.
 
+## [0.1.64-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.64-dev) · Settlement defenses
+
+**Latest release**　·　02.01.2027
+
+![Settlement defenses](screenshots/defense-storm.jpg)
+
+### Added
+
+- Equip a hammer and open the Defense tab. Attack ranges appear during placement and construction. Yellow markers mean the structure needs power from a statue.
+- Storm Eye strikes the nearest visible ground or flying monster within 16 m. Frost Bloom slows ground enemies by half for 3 seconds. Both need a statue within 20 m.
+- The Sentry Ballista shoots up to 22 m. Hold E for 2 seconds to load 6 bolts using 6 sticks and an iron ingot. The Gate Hammer knocks enemies back and stuns them. Hold E for 3 seconds to wind it for 4 strikes.
+- Each defense has its own animation and sound. A red flag tells you when to reload the ballista or wind the hammer.
+- F6 → Building → Build without materials. Solo players and hosts can also finish existing plans without further deliveries. Turn the option off to restore normal costs.
+
 ## [0.1.63-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.63-dev) · Wings of the Curse
 
-**Latest release**　·　01.01.2027
+01.01.2027
+
+<details>
+<summary>Show changes · 0.1.63-dev</summary>
 
 ![Wings of the Curse](screenshots/winged.png)
 
@@ -27,6 +44,8 @@ Screenshots illustrate the features. Some were taken in later builds.
 
 - E shows a single interaction. When a chest and workbench stand together, you open the nearer one. You can hide the E prompt for cats in Settings.
 - The campfire preview shows the actual model and changes color to indicate whether you can place it.
+
+</details>
 
 ## [0.1.62-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.62-dev) · Creature Studio and the campfire menu
 

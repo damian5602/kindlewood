@@ -17,6 +17,8 @@
 
 Gospodarz prowadzi świat i zapisuje jego stan. Przed zakończeniem wspólnej gry poczekajcie na zapis. Po ponownym połączeniu wybierzcie ten sam świat u tego samego gospodarza.
 
+Gospodarz może włączyć dla siebie budowanie bez materiałów w **F6 → Budowanie**. Pozostali gracze nadal dostarczają materiały. [Przewodnik po obronie osady](defenses.pl.md).
+
 ---
 
 [← Jaskinie i wyspy](exploration.pl.md)　·　[Wiki gracza](../README.pl.md)　·　[Studio stworów →](studio.pl.md)

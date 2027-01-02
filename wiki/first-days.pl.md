@@ -26,6 +26,8 @@ Gdy posąg stoi, odrodzisz się przy łóżku albo przy posągu. Bez niego śmie
 
 Co trzecią noc szykuj się do obrony. Naprawiaj posąg klawiszem **E**. Za 3 kamienie i 2 patyki odzyskasz do 100 punktów wytrzymałości. Przez 8 sekund po trafieniu naprawa daje połowę efektu.
 
+Po postawieniu posągu możesz zasilić [Oko Burzy i Kwiat Mrozu](defenses.pl.md) w promieniu 20 m.
+
 ---
 
 [← Sterowanie i ustawienia](controls.pl.md)　·　[Wiki gracza](../README.pl.md)　·　[Warsztat i ognisko →](crafting.pl.md)

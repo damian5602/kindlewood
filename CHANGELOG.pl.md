@@ -4,9 +4,26 @@
 
 Zdjęcia ilustrują opisane funkcje. Część pochodzi z nowszych wersji gry.
 
+## [0.1.64-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.64-dev) · Obrona osady
+
+**Najnowsza wersja**　·　02.01.2027
+
+![Obrona osady](screenshots/defense-storm.jpg)
+
+### Dodano
+
+- Wybierz młotek i otwórz zakładkę Obrona. Podczas ustawiania i budowy zobaczysz zasięg ataku. Żółte oznaczenie ostrzega o braku zasilania z posągu.
+- Oko Burzy razi najbliższego widocznego potwora na ziemi lub w powietrzu w promieniu 16 m. Kwiat Mrozu spowalnia naziemnych wrogów o połowę na 3 s. Obie budowle potrzebują posągu w promieniu 20 m.
+- Balista strażnicza strzela na 22 m. Przytrzymaj E przez 2 s, żeby załadować 6 bełtów z 6 patyków i sztabki żelaza. Młot bramny odrzuca i ogłusza napastników. Przytrzymaj E przez 3 s, żeby nakręcić go na 4 uderzenia.
+- Każda budowla ma własną animację i dźwięk. Czerwona chorągiewka wskazuje pustą balistę lub rozładowany młot.
+- F6 → Budowanie → Budowanie bez materiałów. Gracz solo i gospodarz mogą też dokończyć istniejące zarysy bez kolejnych dostaw. Po wyłączeniu tej opcji wracają zwykłe koszty.
+
 ## [0.1.63-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.63-dev) · Skrzydła klątwy
 
-**Najnowsza wersja**　·　01.01.2027
+01.01.2027
+
+<details>
+<summary>Pokaż zmiany · 0.1.63-dev</summary>
 
 ![Skrzydła klątwy](screenshots/winged.png)
 
@@ -27,6 +44,8 @@ Zdjęcia ilustrują opisane funkcje. Część pochodzi z nowszych wersji gry.
 
 - Klawisz E wskazuje jedną interakcję. Przy stojących obok siebie skrzyni i warsztacie otworzysz bliższy obiekt. W ustawieniach możesz ukryć podpowiedź E przy kotach.
 - Podgląd ogniska pokazuje jego model i kolorem wskazuje, czy możesz je tam postawić.
+
+</details>
 
 ## [0.1.62-dev](https://github.com/damian5602/kindlewood/releases/tag/v0.1.62-dev) · Studio stworów i menu Ognisko
 

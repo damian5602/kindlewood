@@ -44,6 +44,8 @@ i przetłumacz teksty po prawej stronie.
 
 Brakujące teksty gra bierze z angielskiego. Tłumaczenie wciąż trwa — część gry jest na razie tylko po polsku.
 
+**F6 → Budowanie** pozwala graczowi solo i gospodarzowi włączyć budowanie bez materiałów. Przytrzymaj **E** przy [baliście lub młocie bramnym](defenses.pl.md), żeby przygotować mechanizm.
+
 ---
 
 [← Studio stworów](studio.pl.md)　·　[Wiki gracza](../README.pl.md)　·　[Pierwsze dwa dni →](first-days.pl.md)
